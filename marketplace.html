@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Referencia técnica de Boreal ERP Solutions: marketplace geolocalizado conectado a Odoo 18.">
+    <meta name="theme-color" content="#071521"><title>Marketplace conectado a Odoo | Boreal ERP Solutions</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../styles.css">
+  </head>
+  <body class="project-page"><a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header"><div class="shell nav-wrap"><a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path d="M8 31.5 21 7l13 24.5h-7.6L21 21.2l-5.4 10.3H8Z"/></svg><span>Boreal <strong>ERP Solutions</strong></span></a><nav class="main-nav" aria-label="Navegación principal"><a href="../index.html#proyectos">Proyectos</a><a href="../index.html#servicios">Servicios</a><a class="nav-cta" href="../index.html#contacto">Hablemos</a></nav></div></header>
+    <main id="contenido"><section class="project-hero"><div class="shell project-hero-grid"><div><a class="back-link" href="../index.html#proyectos">Volver a proyectos</a><p class="eyebrow">MVP técnico · Odoo 18</p><h1>Marketplace geolocalizado conectado a Odoo</h1><p class="hero-lead">Arquitectura para descubrir productos y tiendas cercanas sin exponer las instancias operativas de los comercios ni bloquear su funcionamiento.</p></div><dl class="project-facts"><div><dt>Tipo</dt><dd>Plataforma multicomercio</dd></div><div><dt>Versión</dt><dd>Odoo 18 Community</dd></div><div><dt>Estado</dt><dd>Primer vertical en desarrollo</dd></div><div><dt>Contexto</dt><dd>Conectividad limitada</dd></div></dl></div></section>
+      <div class="shell project-content"><article class="project-copy"><h2>El reto</h2><p>Centralizar el descubrimiento de productos de múltiples comercios sin permitir que una aplicación pública consulte directamente cada Odoo, y mostrando con honestidad la antigüedad de la disponibilidad publicada.</p>
+        <h2>La arquitectura</h2><p>Los conectores autorizados generan eventos hacia un catálogo central. El núcleo normaliza la información, conserva aislamiento por comercio y expone una API optimizada para búsqueda. Una caída del marketplace no interrumpe ventas, inventario ni contabilidad de las empresas participantes.</p>
+        <h2>Principios aplicados</h2><ul><li>Publicación voluntaria y explícita.</li><li>Sincronización eventual con fecha de actualización visible.</li><li>Aislamiento por tenant, compañía, sucursal y almacén.</li><li>Ingestión idempotente y autenticada mediante HMAC.</li><li>Operación independiente de cada Odoo.</li><li>Diseño orientado a bajo consumo de datos.</li></ul>
+        <h2>Demostración reproducible</h2><p>El proyecto incluye un entorno Docker con un Odoo central y otro operativo, datos sintéticos y un flujo de publicación desde el comercio hacia el catálogo.</p>
+        <h2>Estado y límites</h2><p>El núcleo, el conector, los contratos y la demostración disponen de validaciones estáticas. El concepto todavía no ha sido validado con comercios reales y no se presenta como producto listo para producción.</p>
+      </article><aside class="project-aside"><h2>¿Necesitas conectar varias operaciones?</h2><p>Podemos analizar contratos de integración que mantengan el sistema principal aislado y disponible.</p><a class="button" href="mailto:borealerpsolutions@gmail.com?subject=Consulta%20sobre%20marketplace%20conectado%20a%20Odoo">Conversar sobre el proyecto</a></aside></div></main>
+    <footer class="site-footer"><div class="shell footer-grid"><div class="footer-brand"><strong>Boreal ERP Solutions</strong><p>Soluciones empresariales con dirección y claridad.</p></div><p class="legal">Proyecto propio con datos sintéticos; no representa una implementación de cliente. Boreal ERP Solutions no es partner oficial de Odoo S.A.</p><p class="copyright">© <span data-year></span> Boreal ERP Solutions</p></div></footer><script src="../script.js"></script>
+  </body>
+</html>
