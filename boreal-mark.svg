@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Símbolo Boreal North</title>
+  <desc id="desc">Forma ascendente inspirada en el norte y la aurora boreal</desc>
+  <path d="M12 78 48 14l36 64H67L48 44 29 78H12Z" fill="#835979"/>
+  <path d="M29 78 48 44l19 34H55.5L48 64.5 40.5 78H29Z" fill="#0AA39C"/>
+  <path d="M39.5 78 48 62.5 56.5 78h-17Z" fill="#071521" opacity=".18"/>
+</svg>

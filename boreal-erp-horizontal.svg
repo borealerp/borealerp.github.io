@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" role="img" aria-labelledby="title desc">
+  <title id="title">Boreal ERP Solutions</title>
+  <desc id="desc">Símbolo Boreal North y nombre de la marca Boreal ERP Solutions</desc>
+  <g transform="translate(25 12) scale(2.25)">
+    <path d="M12 78 48 14l36 64H67L48 44 29 78H12Z" fill="#835979"/>
+    <path d="M29 78 48 44l19 34H55.5L48 64.5 40.5 78H29Z" fill="#0AA39C"/>
+    <path d="M39.5 78 48 62.5 56.5 78h-17Z" fill="#071521" opacity=".18"/>
+  </g>
+  <g transform="translate(260 70)">
+    <text x="0" y="55" fill="#0A1B27" font-family="Noto Sans, Arial, sans-serif" font-size="64" font-weight="750" letter-spacing="1">BOREAL</text>
+    <rect x="2" y="77" width="46" height="4" rx="2" fill="#0AA39C"/>
+    <text x="61" y="89" fill="#52636C" font-family="Noto Sans, Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="3.2">ERP SOLUTIONS</text>
+  </g>
+</svg>
