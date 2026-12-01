@@ -38,6 +38,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .nav-wrap { min-height: 5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; letter-spacing: -.02em; }
 .brand strong { font-weight: 700; }
+.brand-logo { width: 13.5rem; height: auto; display: block; }
 .brand-mark { width: 2rem; fill: var(--mint); }
 .brand-mark-inner { fill: var(--night); opacity: .3; }
 .main-nav { display: flex; align-items: center; gap: 1.75rem; font-size: .92rem; }
@@ -75,7 +76,7 @@ h1 span { color: transparent; background: linear-gradient(100deg, var(--mint), v
 .orbit-one { inset: 8%; }
 .orbit-two { inset: 24%; border-style: dashed; animation: rotate 28s linear infinite; }
 .core-card { position: absolute; inset: 34%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(10,37,50,.88); border: 1px solid rgba(130,240,197,.3); border-radius: 1.5rem; box-shadow: 0 0 5rem rgba(92,204,230,.15); backdrop-filter: blur(12px); }
-.core-card svg { width: 2.5rem; margin-bottom: .35rem; fill: var(--mint); }
+.core-card img { width: 5.2rem; height: auto; margin-bottom: .35rem; }
 .core-card span { font-weight: 800; }
 .core-card small { color: rgba(255,255,255,.5); font-size: .65rem; }
 .satellite { position: absolute; min-width: 7rem; padding: .65rem .85rem; color: rgba(255,255,255,.78); background: rgba(10,37,50,.72); border: 1px solid rgba(255,255,255,.12); border-radius: .7rem; text-align: center; box-shadow: 0 .8rem 2rem rgba(0,0,0,.2); backdrop-filter: blur(10px); font-size: .77rem; }
@@ -230,6 +231,7 @@ h1 span { color: transparent; background: linear-gradient(100deg, var(--mint), v
 @media (max-width: 620px) {
   .shell { width: min(calc(100% - 1.5rem), var(--shell)); }
   .brand span { font-size: .9rem; }
+  .brand-logo { width: 10.5rem; }
   .hero-grid { min-height: auto; padding-bottom: 4rem; }
   h1 { font-size: clamp(2.15rem, 8.5vw, 2.75rem); }
   .trust-list { gap: 1rem; justify-content: space-between; }
