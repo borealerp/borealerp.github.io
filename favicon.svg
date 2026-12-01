@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Boreal ERP Solutions">
   <rect width="64" height="64" rx="14" fill="#071521"/>
-  <path d="M10 51 32 11l22 40H43L32 31 21 51H10Z" fill="#B785A9"/>
-  <path d="M21 51 32 31l11 20h-8l-3-6-3 6h-8Z" fill="#33D2C8"/>
+  <path d="M11 51 32 11l21 40H42L32 27 22 51H11Z" fill="#B785A9"/>
+  <path d="M22 51 32 27l10 24h-7l-3-9-3 9h-7Z" fill="#33D2C8"/>
 </svg>

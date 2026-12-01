@@ -2,9 +2,9 @@
   <title id="title">Boreal ERP Solutions</title>
   <desc id="desc">Versión para fondos oscuros del símbolo Boreal North y nombre de Boreal ERP Solutions</desc>
   <g transform="translate(25 12) scale(2.25)">
-    <path d="M12 78 48 14l36 64H67L48 44 29 78H12Z" fill="#B785A9"/>
-    <path d="M29 78 48 44l19 34H55.5L48 64.5 40.5 78H29Z" fill="#33D2C8"/>
-    <path d="M39.5 78 48 62.5 56.5 78h-17Z" fill="#071521" opacity=".55"/>
+    <path d="M14 78 48 14l34 64H65L48 38 31 78H14Z" fill="#B785A9"/>
+    <path d="M31 78 48 38l17 40H54L48 59 42 78H31Z" fill="#33D2C8"/>
+    <path d="M41.5 78 48 57.5 54.5 78h-13Z" fill="#071521" opacity=".55"/>
   </g>
   <g transform="translate(260 70)">
     <text x="0" y="55" fill="#FFFFFF" font-family="Noto Sans, Arial, sans-serif" font-size="64" font-weight="750" letter-spacing="1">BOREAL</text>
