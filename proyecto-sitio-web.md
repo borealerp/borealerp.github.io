@@ -97,6 +97,25 @@ Se adoptó una dirección visual corporativa inspirada en la aurora boreal:
 - Símbolo propio basado en una forma geométrica ascendente.
 - Diseño adaptable a computadoras, tabletas y teléfonos.
 
+La identidad original denominada “Boreal Cloud Solutions” se adaptó a la nueva
+marca **Boreal ERP Solutions**. La nube original se sustituyó por **Boreal
+North**, una evolución del símbolo triangular inicial. Su forma ascendente
+evoca norte, aurora, dirección y las capas coordinadas de un sistema ERP, sin
+utilizar ni imitar el logotipo oficial de Odoo.
+
+El conjunto se reconstruyó para uso digital:
+
+- Descriptor actualizado a `ERP SOLUTIONS`.
+- Fondo transparente.
+- Versión horizontal para fondos claros.
+- Versión horizontal con contraste para fondos oscuros.
+- Isotipo independiente para aplicaciones compactas.
+- Favicon derivado del mismo símbolo para conservar reconocimiento visual.
+- Proporciones y espaciado tipográfico ajustados para encabezados web.
+
+Los activos se almacenan en `assets/brand/` y el sitio utiliza SVG para evitar
+pérdida de calidad en pantallas de alta densidad.
+
 Durante la revisión se redujo el tamaño del encabezado principal para lograr
 una presencia más institucional y menos promocional. El título principal tiene
 un máximo de `3.7rem` en pantallas amplias y `2.75rem` en móviles.
@@ -152,6 +171,10 @@ infraestructura en esta primera etapa.
 ```text
 .
 ├── assets/
+│   ├── brand/
+│   │   ├── boreal-erp-horizontal.svg
+│   │   ├── boreal-erp-horizontal-dark.svg
+│   │   └── boreal-mark.svg
 │   └── favicon.svg
 ├── docs/
 │   └── proyecto-sitio-web.md
